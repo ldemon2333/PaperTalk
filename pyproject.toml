@@ -1,0 +1,11 @@
+[project]
+name = "papertalk"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "hello-agents[all]==0.2.8",
+    "pypdf>=4.0.0",
+    "pytest>=8.0.0",
+]
